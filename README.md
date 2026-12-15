@@ -8,8 +8,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=560&lines=Hi+there%2C+I'm+Thisara+%F0%9F%91%8B;Associate+Software+Engineer;BSc+(Hons)+Computer+Science+Graduate+%F0%9F%8E%93;Always+learning%2C+always+building.">
-  <img alt="tagline" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=000000&center=true&vCenter=true&width=560&lines=Hi+there%2C+I'm+Thisara+%F0%9F%91%8B;Associate+Software+Engineer;BSc+(Hons)+Computer+Science+Graduate+%F0%9F%8E%93;Always+learning%2C+always+building.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=640&lines=Hi+there%2C+I'm+Thisara+%F0%9F%91%8B;Associate+Software+Engineer+%40+Creatx+Software;BSc+(Hons)+Computer+Science+Graduate+%F0%9F%8E%93;Always+learning%2C+always+building.">
+  <img alt="tagline" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=000000&center=true&vCenter=true&width=640&lines=Hi+there%2C+I'm+Thisara+%F0%9F%91%8B;Associate+Software+Engineer+%40+Creatx+Software;BSc+(Hons)+Computer+Science+Graduate+%F0%9F%8E%93;Always+learning%2C+always+building.">
 </picture>
 
 <br>
@@ -28,6 +28,18 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/fetch-card-dark.svg">
   <img alt="thisara@github fetch card" src="assets/fetch-card-light.svg">
 </picture>
+
+</div>
+
+<br>
+
+## Experience
+
+<div align="center">
+
+💼 **Associate Software Engineer** at **[Creatx Software](https://creatxsoftware.com/)**
+
+![Role](https://img.shields.io/badge/Associate-Software_Engineer-000000?style=flat-square) [![Company](https://img.shields.io/badge/Creatx-Software-000000?style=flat-square)](https://creatxsoftware.com/)
 
 </div>
 

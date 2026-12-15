@@ -5,12 +5,12 @@
   <rect x="300" y="168" width="480" height="58" rx="6" fill="#2a2a2a" transform="rotate(5 540 197)"/>
 
   <!-- left role text -->
-  <text x="30" y="100" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#e6e6e6">Undergraduate Student</text>
+  <text x="30" y="100" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#e6e6e6">BSc (Hons) Graduate</text>
   <text x="30" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">Software Engineer</text>
 
   <!-- badge chip -->
   <rect x="30" y="188" width="192" height="34" rx="17" fill="#ffffff"/>
-  <text x="126" y="210" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#000000" text-anchor="middle" letter-spacing="0.5">STUDENT AT NIBM</text>
+  <text x="126" y="210" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#000000" text-anchor="middle" letter-spacing="0.5">FIRST CLASS HONOURS</text>
 
   <!-- center illustration -->
   <svg x="390" y="10" width="220" height="220" viewBox="0 0 200 200">

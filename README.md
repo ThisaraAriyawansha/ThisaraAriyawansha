@@ -39,7 +39,7 @@
 
 🎓 **Officially a graduate!**
 
-**BSc (Hons) Computer Science (Software Engineering)** · **First Class Honours**
+**BSc (Hons) Computer Science (Software Engineering)** · **First Class Honours**<br>
 University of Wolverhampton
 
 ![Degree](https://img.shields.io/badge/BSc_(Hons)-Computer_Science_(Software_Engineering)-000000?style=flat-square) ![Classification](https://img.shields.io/badge/First_Class-Honours-000000?style=flat-square) ![University](https://img.shields.io/badge/University_of-Wolverhampton-000000?style=flat-square)

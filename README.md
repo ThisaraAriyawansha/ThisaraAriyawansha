@@ -8,8 +8,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=560&lines=Hi+there%2C+I'm+Thisara+%F0%9F%91%8B;Associate+Software+Engineer;Always+learning%2C+always+building.">
-  <img alt="tagline" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=000000&center=true&vCenter=true&width=560&lines=Hi+there%2C+I'm+Thisara+%F0%9F%91%8B;Associate+Software+Engineer;Always+learning%2C+always+building.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=560&lines=Hi+there%2C+I'm+Thisara+%F0%9F%91%8B;Associate+Software+Engineer;BSc+(Hons)+Computer+Science+Graduate+%F0%9F%8E%93;Always+learning%2C+always+building.">
+  <img alt="tagline" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=000000&center=true&vCenter=true&width=560&lines=Hi+there%2C+I'm+Thisara+%F0%9F%91%8B;Associate+Software+Engineer;BSc+(Hons)+Computer+Science+Graduate+%F0%9F%8E%93;Always+learning%2C+always+building.">
 </picture>
 
 <br>
@@ -28,6 +28,21 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/fetch-card-dark.svg">
   <img alt="thisara@github fetch card" src="assets/fetch-card-light.svg">
 </picture>
+
+</div>
+
+<br>
+
+## Education
+
+<div align="center">
+
+🎓 **Officially a graduate!**
+
+**BSc (Hons) Computer Science (Software Engineering)** · **First Class Honours**
+University of Wolverhampton
+
+![Degree](https://img.shields.io/badge/BSc_(Hons)-Computer_Science_(Software_Engineering)-000000?style=flat-square) ![Classification](https://img.shields.io/badge/First_Class-Honours-000000?style=flat-square) ![University](https://img.shields.io/badge/University_of-Wolverhampton-000000?style=flat-square)
 
 </div>
 
@@ -73,5 +88,3 @@
 </picture>
 
 </div>
-
-
